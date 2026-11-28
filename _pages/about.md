@@ -24,6 +24,7 @@ My research focuses on **open-vocabulary object detection and continual adaptati
 <!-- My long-term research goal is to develop robust and scalable open-world perception systems that generalize across domains and incremental learning settings.  -->
 🤝 If you are interested in my research, feel free to get in touch.
 
+They may be better than me right now, but I believe I’ll defeat them before long. Just to be clear, you’re the challenger here.  👇🏻👆🏻 
 <!-- 📢📢 <span style="color:red;">Our group is seeking research assistants to work on multiple projects related to **Post-quantum Cryptography Chip** and **Encrypted mmWave Sensing**. Drop me an email if you are interested. -->
 
 # 🔥 News
